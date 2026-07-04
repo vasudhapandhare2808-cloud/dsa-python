@@ -1,34 +1,23 @@
 """
 Topic: Variables in Python
 Author: Vasudha Pandhare
-Description: This program demonstrates how to declare variables of different
-data types and display their values using the print() function.
+Description: Learn how to declare variables and print their values.
 """
 
-# ==========================
 # Variables
-# ==========================
 
-name = "Vasudha"                 # String
-college = "MIT WPU"              # String
-branch = "ECE (AI-ML)"           # String
-semester = 7                     # Integer
-cgpa = 8.13                      # Float
-internship_ready = False         # Boolean
+name = "Vasudha"
+college = "MIT WPU"
+branch = "ECE (AI-ML)"
+semester = 7
+cgpa = 8.13
+internship_ready = False
 
-# ==========================
-# Display Information
-# ==========================
+# Display Variables
 
-print("--------------------------------")
-print("      Student Information")
-print("--------------------------------")
-
-print("Name              :", name)
-print("College           :", college)
-print("Branch            :", branch)
-print("Semester          :", semester)
-print("CGPA              :", cgpa)
-print("Internship Ready  :", internship_ready)
-
-print("--------------------------------")
+print(name)
+print(college)
+print(branch)
+print(semester)
+print(cgpa)
+print(internship_ready)
